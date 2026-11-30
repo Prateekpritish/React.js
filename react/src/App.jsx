@@ -1,8 +1,12 @@
-
+import CustomMessage from "./Myfile";
 
 function App() {
-
-  return <h1> Welcome to React </h1>;
+  return (
+    <>
+      <CustomMessage />
+      <h1>welcome to react js</h1>
+    </>
+  );
 }
 
 export default App;
