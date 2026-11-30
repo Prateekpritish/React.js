@@ -20,6 +20,6 @@
 
 ### # npx is renting | npm is buying
 
-### npx - Generates your starter project folder along with a package.json file
+#### npx - Generates your starter project folder along with a package.json file
 
-### npm - Reads that package.json shopping list, permanently downloads React and all its dependencies, and creates the node_modules folder inside your project.
+#### npm - Reads that package.json shopping list, permanently downloads React and all its dependencies, and creates the node_modules folder inside your project.
