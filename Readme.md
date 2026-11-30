@@ -23,3 +23,11 @@
 #### npx - Generates your starter project folder along with a package.json file
 
 #### npm - Reads that package.json shopping list, permanently downloads React and all its dependencies, and creates the node_modules folder inside your project.
+
+## Some basic commands
+
+- npx create-react-app < project folder name>
+- npm run dev
+- npm run build
+- npm update
+- npx create-vite@latest
