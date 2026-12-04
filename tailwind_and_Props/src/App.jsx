@@ -13,7 +13,7 @@ function App() {
   return (
     <>
       <div className=" bg-black ">
-        <h1 className="bg-green-400 mx-auto w-fit rounded-xl text-justify text-center p-2 text-black text-xl  ">
+        <h1 className="bg-green-400 mx-auto w-fit rounded-xl text-justify  p-2 text-black text-xl  ">
           Tailwind test
         </h1>
       </div>
